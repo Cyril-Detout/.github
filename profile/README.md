@@ -56,4 +56,4 @@ Vibe codeur et chef d'orchestre, je pars d'un problème réel et je vais jusqu'�
 - Quand le code n'est pas publié, le dépôt le dit dès le début.
 - Chaque dépôt dit qui a fait quoi, et annonce ses limites.
 
-🌐 [Mon portfolio](https://portfolio.cissouhub.cloud/technique/) · ✉️ cissoustudio@gmail.com
+🌐 [Mon portfolio](https://portfolio.cissouhub.cloud/technique/) · ✉️ cyril.detout@gmail.com
