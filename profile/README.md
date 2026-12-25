@@ -1,18 +1,58 @@
+<img alt="Cyril Detout, intégrateur IA, outils sur mesure et automatisations" src="https://raw.githubusercontent.com/Cyril-Detout/.github/main/profile/images/banniere.webp" width="100%">
+
 # Cyril Detout
 
-**Concepteur d'outils IA et d'automatisations**, Occitanie, à distance partout en France.
+**Intégrateur IA : outils sur mesure et automatisations.** Je cherche un poste en Occitanie, stage ou mission possibles.
 
-Je pars d'un problème réel et je construis l'outil qui le règle, avec une équipe d'agents IA que je cadre, teste et valide.
+Vibe codeur et chef d'orchestre, je pars d'un problème réel et je vais jusqu'à la mise en ligne : interface, automatisations, serveur. **Les agents écrivent le code, je dirige et je contrôle.** Rien n'est « fini » tant que je ne l'ai pas validé.
 
-## Par où commencer
+## 🎼 Qui fait quoi
 
-| Projet | Ce qu'il montre |
+| Moi | Mes agents IA |
 |---|---|
-| [equipe-agents](https://github.com/Cyril-Detout/equipe-agents) | Encadrer des agents IA : mémoire commune, limites écrites, preuves obligatoires |
+| Je comprends le besoin | Ils écrivent le code |
+| Je conçois et je fixe les limites | Ils proposent des corrections |
+| Je distribue les rôles | Ils testent et relisent |
+| J'arbitre, je vérifie, je décide | Ils documentent |
 
-## Bon à savoir
+## 👀 Par où commencer
 
-- Ces dépôts sont des **démonstrations** faites pour être lues. Les projets de mes utilisateurs restent privés.
-- Le code est écrit avec mes agents IA. Chaque dépôt dit qui a fait quoi, et ses limites.
+| Projet | Ce qu'il fait, ce qu'on y trouve |
+|---|---|
+| 🎼 [**equipe-agents**](https://github.com/Cyril-Detout/equipe-agents) | Ma façon de diriger des agents IA, en modèle réduit. **Code, tests, documentation.** |
+| 🕶️ [**lecteur-de-dossier**](https://github.com/Cyril-Detout/lecteur-de-dossier) | Faire analyser un dossier par une IA sans lui donner les noms. **Code, tests, documentation.** |
+| 🏆 [**killrace-scorer-vitrine**](https://github.com/Cyril-Detout/killrace-scorer-vitrine) | Lire des captures de jeu et compter les points d'un tournoi. **Documentation et captures.** |
+| 🧠 [**mon-ecosysteme**](https://github.com/Cyril-Detout/mon-ecosysteme) | Mémoire commune, agents, automatisations et serveur. **Documentation.** |
 
-[Portfolio](https://portfolio.cissouhub.cloud) · cissoustudio@gmail.com
+[![Aperçu du lecteur de dossier : les noms sont remplacés par des repères](https://raw.githubusercontent.com/Cyril-Detout/lecteur-de-dossier/main/apercu.png)](https://github.com/Cyril-Detout/lecteur-de-dossier)
+
+<sub>Dossier entièrement inventé.</sub>
+
+## 🧰 Avec quoi je travaille
+
+| Domaine | Outils |
+|---|---|
+| Agents IA | Claude, Claude Code, MCP |
+| Automatisation | n8n, webhooks, bots Telegram et Discord |
+| Serveur | VPS Linux, Docker Compose, Traefik, HTTPS |
+| Données | PostgreSQL, SQLite, Firebase |
+| Mémoire et suivi | Obsidian, Git, GitHub Actions |
+
+## 📄 Mon CV
+
+[Ouvrir le CV en PDF](https://github.com/Cyril-Detout/.github/blob/main/profile/CV-Cyril-Detout.pdf)
+
+<details>
+<summary><b>Cliquer pour voir mon CV</b></summary>
+
+[![CV de Cyril Detout, intégrateur IA](https://raw.githubusercontent.com/Cyril-Detout/.github/main/profile/images/cv.webp)](https://github.com/Cyril-Detout/.github/blob/main/profile/CV-Cyril-Detout.pdf)
+
+</details>
+
+## 🧭 Bon à savoir
+
+- Ces dépôts montrent mon travail avec des **données inventées**.
+- Quand le code n'est pas publié, le dépôt le dit dès le début.
+- Chaque dépôt dit qui a fait quoi, et annonce ses limites.
+
+🌐 [Mon portfolio](https://portfolio.cissouhub.cloud/technique/) · ✉️ cissoustudio@gmail.com
