@@ -22,6 +22,7 @@ Vibe codeur et chef d'orchestre, je pars d'un problème réel et je vais jusqu'�
 | 🎼 [**equipe-agents**](https://github.com/Cyril-Detout/equipe-agents) | Ma façon de diriger des agents IA, en modèle réduit. **Code, tests, documentation.** |
 | 🕶️ [**lecteur-de-dossier**](https://github.com/Cyril-Detout/lecteur-de-dossier) | Faire analyser un dossier par une IA sans lui donner les noms. **Code, tests, documentation.** |
 | 🏆 [**killrace-scorer-vitrine**](https://github.com/Cyril-Detout/killrace-scorer-vitrine) | Lire des captures de jeu et compter les points d'un tournoi. **Documentation et captures.** |
+| 🎬 [**veille-n8n**](https://github.com/Cyril-Detout/veille-n8n) | Repérer des vidéos, les résumer avec une IA locale, préparer une fiche. **Workflow n8n à importer, documentation.** |
 | 🧠 [**mon-ecosysteme**](https://github.com/Cyril-Detout/mon-ecosysteme) | Mémoire commune, agents, automatisations et serveur. **Documentation.** |
 
 [![Aperçu du lecteur de dossier : les noms sont remplacés par des repères](https://raw.githubusercontent.com/Cyril-Detout/lecteur-de-dossier/main/apercu.png)](https://github.com/Cyril-Detout/lecteur-de-dossier)
