@@ -2,7 +2,7 @@
 
 # Cyril Detout
 
-**Intégrateur IA : outils sur mesure et automatisations.** Je cherche un poste en Occitanie, stage ou mission possibles.
+**Intégrateur IA : outils sur mesure et automatisations.** Basé en Occitanie.
 
 Vibe codeur et chef d'orchestre, je pars d'un problème réel et je vais jusqu'à la mise en ligne : interface, automatisations, serveur. **Les agents écrivent le code, je dirige et je contrôle.** Rien n'est « fini » tant que je ne l'ai pas validé.
 
